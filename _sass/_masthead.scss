@@ -40,6 +40,18 @@
   }
 }
 
+body:has(#main .pub-index) .masthead__inner-wrap {
+  max-width: 1480px;
+  padding-left: 1rem;
+}
+
+.masthead .greedy-nav .visible-links {
+  @media (min-width: 1100px) {
+    a { margin-inline: 1.2rem; }
+  }
+  li:first-child a { margin-left: 0; }
+}
+
 .masthead__menu {
 
   ul {

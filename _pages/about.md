@@ -13,7 +13,7 @@ I'm Zitong Wang, currently an undergraduate student at [Sun Yat-sen University](
 
 News 🔥
 ======
-* **[2026-12]** [Delta-K](https://arxiv.org/abs/2603.10210) was accepted at AAAI 2027! See you in Montréal!
+* **[2026-12]** [Delta-K](https://arxiv.org/abs/2603.10210) was accepted at AAAI 2027! I've wanted to visit Montréal for years!
 * **[2026-08]** 1 paper accepted at EMNLP 2026 (Budapest, Hungary)!
 * **[2026-06]** Started LLM Research Internship at [IQuest Research, UBIQUANT](https://www.ubiquant.com/website/ai) , developing more powerful pretraining models!
 * **[2026-04]** 1 paper accepted by ICML 2026 as Spotlight (top 2.2%)！ See you in Seoul！

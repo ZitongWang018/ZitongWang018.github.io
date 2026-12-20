@@ -13,8 +13,8 @@
   category: pretraining
   teaser: "/images/2610.25086.png"
   badge: "arXiv"
-  authors_html: "Yiqin Hao, <strong><u>Zitong Wang</u></strong>, Boyi Zeng, He Li, Shixiang Song, Feichen Song, Yifan Liu, Ran Tao, Bryan Dai, Zhouhan Lin"
-  authors_note_html: "Co-first author"
+  authors_html: "Yiqin Hao<sup>*</sup>, <strong><u>Zitong Wang</u></strong><sup>*</sup>, Boyi Zeng, He Li, Shixiang Song, Feichen Song, Yifan Liu, Ran Tao, Bryan Dai, Zhouhan Lin"
+  authors_note_html: "<sup>*</sup> Equal contribution"
   links:
     - label: PDF
       url: "https://arxiv.org/pdf/2610.25086"

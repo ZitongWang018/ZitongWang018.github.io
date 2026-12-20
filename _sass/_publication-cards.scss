@@ -44,8 +44,10 @@ $pub-thumb-box-height: 174px;
   align-items: center;
   gap: 1rem;
   scroll-margin-top: 6rem;
-  color: #563777;
-  font: bold 1.42rem Georgia, serif;
+  color: #625474;
+  font-family: inherit;
+  font-weight: 700;
+  font-size: 1.32rem;
   &::after { content: ""; flex: 1; height: 1px; background: #dfd4eb; }
 }
 
