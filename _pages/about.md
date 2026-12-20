@@ -9,7 +9,9 @@ redirect_from:
 
 About me
 ======
-I'm Zitong Wang, an undergraduate student at [Sun Yat-sen University](https://www.sysu.edu.cn/). I am currently a research intern at the [LAI Lab](https://qcwthu.github.io/), working with Prof. [Chengwei Qin](https://qcwthu.github.io/). Previously, I interned at the [LUMIA Lab](https://github.com/LUMIA-Group), supervised by Prof. [Zhouhan Lin](https://hantek.github.io/). During my undergraduate studies, I am also mentored by Prof. [Weibin Wu](https://sse.sysu.edu.cn/teacher/249).
+I'm Zitong Wang, an incoming PhD student at [HKUST(GZ)](https://www.hkust-gz.edu.cn/). I'll be joining the [LAI Lab](https://qcwthu.github.io/) under the supervision of Prof. [Chengwei Qin](https://qcwthu.github.io/).
+
+I'm currently an undergraduate at [Sun Yat-sen University](https://www.sysu.edu.cn/), mentored by Prof. [Weibin Wu](https://sse.sysu.edu.cn/teacher/249). Previously, I interned at the [LUMIA Lab](https://github.com/LUMIA-Group) under the supervision of Prof. [Zhouhan Lin](https://hantek.github.io/).
 
 **Research interests**
 
