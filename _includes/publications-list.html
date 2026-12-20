@@ -1,6 +1,15 @@
 {% comment %}Homepage & /publications/; data in _data/publications.yml{% endcomment %}
-{% assign pubs = site.data.publications %}
-{% if pubs %}
+{% assign topics = "LLM Pretraining|Multimodal / Diffusion|Agent" | split: "|" %}
+{% assign anchors = "pretraining|multimodal|agent" | split: "|" %}
+<nav class="pub-index" aria-label="Publication topics">
+  {% for topic in topics %}
+  <a href="#{{ anchors[forloop.index0] }}">{{ topic }}</a>
+  {% endfor %}
+</nav>
+{% for topic in topics %}
+{% assign anchor = anchors[forloop.index0] %}
+{% assign pubs = site.data.publications | where: "category", anchor %}
+<h2 class="pub-topic" id="{{ anchor }}">{{ topic }}</h2>
 <div class="pub-cards">
   {% for pub in pubs %}
   <article class="pub-card">
@@ -22,9 +31,6 @@
       {% if pub.authors_note_html %}
       <p class="pub-card__authors-note">{{ pub.authors_note_html }}</p>
       {% endif %}
-      {% if pub.venue %}
-      <p class="pub-card__venue"><em>{{ pub.venue }}</em></p>
-      {% endif %}
       {% if pub.links and pub.links.size > 0 %}
       <div class="pub-card__actions">
         {% for link in pub.links %}
@@ -34,6 +40,8 @@
       {% endif %}
     </div>
   </article>
+  {% else %}
+  <p>Work in progress.</p>
   {% endfor %}
 </div>
-{% endif %}
+{% endfor %}

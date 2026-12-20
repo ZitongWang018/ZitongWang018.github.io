@@ -1,18 +1,74 @@
-# Publication cards — homepage & /publications/; rendered by _includes/publications-list.html
-#
-# 缩略图流程：
-# 1) 准备 teaser 图（jpg/png/webp）。左侧固定框约 460×248px；整图包含在框内（object-fit: contain）；不足处留白为白底。
-# 2) 把文件放进仓库的 images/（或 images/pubs/ 子文件夹亦可）。
-# 3) 在下面对应论文条目里增加一行：teaser: "/images/你的文件名.png"
-#    （路径以站点根目录为准，开头要有 /；与 permalink/baseurl 无关，Jekyll 会 relative_url。）
-# 4) git add → commit → push，等 GitHub Pages 构建完成后刷新主页。
-#
-# 不写 teaser 时，左侧显示灰色占位块。
-# Optional: authors_note_html — 作者下一行浅色小字说明（可用英文）。
+- title: "PonderLM-2: Pretraining LLM with Latent Thoughts in Continuous Space"
+  category: pretraining
+  teaser: "/images/ponderlm2.png"
+  badge: "ICML 2026 Spotlight"
+  authors_html: "Boyi Zeng, He Li, Shixiang Song, Yixuan Wang, <strong><u>Zitong Wang</u></strong>, Ziwei He, Xinbing Wang, Zhouhan Lin"
+  links:
+    - label: PDF
+      url: "https://arxiv.org/pdf/2509.23184"
+    - label: arXiv
+      url: "https://arxiv.org/abs/2509.23184"
+
+- title: "Dual-Slot: From Serial Loops to Parallel Slots in Language Models"
+  category: pretraining
+  teaser: "/images/2610.25086.png"
+  badge: "arXiv"
+  authors_html: "Yiqin Hao, <strong><u>Zitong Wang</u></strong>, Boyi Zeng, He Li, Shixiang Song, Feichen Song, Yifan Liu, Ran Tao, Bryan Dai, Zhouhan Lin"
+  authors_note_html: "Co-first author"
+  links:
+    - label: PDF
+      url: "https://arxiv.org/pdf/2610.25086"
+    - label: arXiv
+      url: "https://arxiv.org/abs/2610.25086"
+
+- title: "P2N: Reusing Deep Representations for Greater Effective Depth"
+  category: pretraining
+  teaser: "/images/2610.25076.png"
+  badge: "arXiv"
+  authors_html: "Yiqin Hao, Boyi Zeng, <strong><u>Zitong Wang</u></strong>, He Li, Shixiang Song, Feichen Song, Yifan Liu, Ran Tao, Bryan Dai, Zhouhan Lin"
+  links:
+    - label: PDF
+      url: "https://arxiv.org/pdf/2610.25076"
+    - label: arXiv
+      url: "https://arxiv.org/abs/2610.25076"
+
+- title: "Depth-Attention: Cross-Layer Value Mixing for Language Models"
+  category: pretraining
+  teaser: "/images/2606.05014.png"
+  badge: "EMNLP 2026"
+  authors_html: "Boyi Zeng, Yiqin Hao, <strong><u>Zitong Wang</u></strong>, Shixiang Song, He Li, Feichen Song, Yifan Liu, Ziwei He, Xinbing Wang, Zhouhan Lin"
+  links:
+    - label: PDF
+      url: "https://arxiv.org/pdf/2606.05014"
+    - label: arXiv
+      url: "https://arxiv.org/abs/2606.05014"
+
+- title: "Pretraining with Token-Level Adaptive Latent Chain-of-Thought"
+  category: pretraining
+  teaser: "/images/PretrainingwithToken-LevelAdaptiveLatentChain-of-Thought.png"
+  badge: "arXiv"
+  authors_html: "Boyi Zeng, Yiqin Hao, He Li, Shixiang Song, Feichen Song, <strong><u>Zitong Wang</u></strong>, Siyuan Huang, Yi Xu, Ziwei He, Xinbing Wang, Zhouhan Lin"
+  links:
+    - label: PDF
+      url: "https://arxiv.org/pdf/2602.08220"
+    - label: arXiv
+      url: "https://arxiv.org/abs/2602.08220"
+
+- title: "Delta-K: Boosting Multi-Instance Generation via Cross-Attention Augmentation"
+  category: multimodal
+  teaser: "/images/2603.10210.png"
+  badge: "AAAI 2027"
+  authors_html: "<strong><u>Zitong Wang</u></strong>, Zijun Shen, Haohao Xu, Zhengjie Luo, Weibin Wu"
+  links:
+    - label: PDF
+      url: "https://arxiv.org/pdf/2603.10210"
+    - label: arXiv
+      url: "https://arxiv.org/abs/2603.10210"
+
 - title: "Detecting Violations of Physical Common Sense in Images: A Challenge Dataset and Effective Model"
+  category: multimodal
   teaser: "/images/phyvib.png"
   badge: "ACM MM 2025"
-  venue: "ACM Multimedia 2025 (CCF-A)"
   authors_html: "Weibin Wu, <strong><u>Zitong Wang</u></strong>, Zhengjie Luo, Wenqing Chen, Zibin Zheng"
   authors_note_html: "First student author"
   links:
@@ -20,52 +76,3 @@
       url: "https://dl.acm.org/doi/pdf/10.1145/3746027.3755124"
     - label: Project
       url: "https://github.com/ZitongWang018/PhyVIB"
-
-- title: "Delta-K: Boosting Multi-Instance Generation via Cross-Attention Augmentation"
-  teaser: "/images/Deltak.png"
-  badge: "arXiv"
-  venue: "arXiv preprint"
-  authors_html: "<strong><u>Zitong Wang</u></strong>, Zijun Shen, Haohao Xu, Zhengjie Luo, Weibin Wu"
-  links:
-    - label: PDF
-      url: "https://arxiv.org/pdf/2603.10210.pdf"
-    - label: arXiv
-      url: "https://arxiv.org/abs/2603.10210"
-
-- title: "PonderLM-2: Pretraining LLM with Latent Thoughts in Continuous Space"
-  teaser: "/images/ponderlm2.png"
-  badge: "ICML Spotlight"
-  venue: "ICML 2026 Spotlight (top 2.2%)"
-  authors_html: "Boyi Zeng, He Li, Shixiang Song, Yixuan Wang, <strong><u>Zitong Wang</u></strong>, Ziwei He, Xinbing Wang, Zhouhan Lin"
-  links:
-    - label: PDF
-      url: "https://arxiv.org/pdf/2509.23184"
-
-- title: "Every Step a Thought: Implicit Visual Reasoning in Diffusion Language Models"
-  teaser: "/images/Everystepathought.png"
-  badge: "Preprint"
-  venue: "Under review"
-  authors_html: "<strong><u>Zitong Wang</u></strong>, Haohao Xu, Zijun Shen, Weibin Wu, Zibin Zheng"
-  links: []
-
-- title: "AdaPonderLM: Gated Pondering Language Models with Token-Wise Adaptive Depth"
-  teaser: "/images/AdaPonderLM.png"
-  badge: "arXiv"
-  venue: "arXiv preprint"
-  authors_html: "Shixiang Song, He Li, <strong><u>Zitong Wang</u></strong>, Boyi Zeng, Feichen Song, Yixuan Wang, Ziwei He, Zhouhan Lin"
-  links:
-    - label: PDF
-      url: "https://arxiv.org/pdf/2603.01914"
-    - label: arXiv
-      url: "https://arxiv.org/abs/2603.01914"
-
-- title: "Pretraining with Token-Level Adaptive Latent Chain-of-Thought"
-  teaser: "/images/PretrainingwithToken-LevelAdaptiveLatentChain-of-Thought.png"
-  badge: "arXiv"
-  venue: "arXiv preprint"
-  authors_html: "Boyi Zeng, Yiqin Hao, He Li, Shixiang Song, Feichen Song, <strong><u>Zitong Wang</u></strong>, Siyuan Huang, Yi Xu, Ziwei He, Xinbing Wang, Zhouhan Lin"
-  links:
-    - label: PDF
-      url: "https://arxiv.org/pdf/2602.08220.pdf"
-    - label: arXiv
-      url: "https://arxiv.org/abs/2602.08220"

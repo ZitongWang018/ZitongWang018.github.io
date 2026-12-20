@@ -11,18 +11,21 @@ About me
 ======
 I'm Zitong Wang, an undergraduate student at [Sun Yat-sen University](https://www.sysu.edu.cn/). I am currently a research intern at the [LAI Lab](https://qcwthu.github.io/), working with Prof. [Chengwei Qin](https://qcwthu.github.io/). Previously, I interned at the [LUMIA Lab](https://github.com/LUMIA-Group), supervised by Prof. [Zhouhan Lin](https://hantek.github.io/). During my undergraduate studies, I am also mentored by Prof. [Weibin Wu](https://sse.sysu.edu.cn/teacher/249).
 
-My research interests lie in LLM pretraining and model architectures, as well as autonomous agents capable of solving long-horizon tasks. I view these directions through a unified lens of scaling intelligence: pretraining and architectural innovations scale a model's internal capabilities, while agents scale intelligence externally through memory, tool use, interaction, and sustained action in complex environments.
+**Research interests**
 
-I am particularly interested in bridging these two forms of scaling to build more capable and general intelligent systems.
+* LLM pretraining
+* Post-training data
+* Agentic RL
 
 News 🔥
 ======
+* **[2026-12]** [Delta-K](https://arxiv.org/abs/2603.10210) was accepted at AAAI 2027! See you in Montréal!
 * **[2026-08]** 1 paper accepted at EMNLP 2026 (Budapest, Hungary)!
 * **[2026-06]** Started LLM Research Internship at [IQuest Research, UBIQUANT](https://www.ubiquant.com/website/ai) , developing more powerful pretraining models!
 * **[2026-04]** 1 paper accepted by ICML 2026 as Spotlight (top 2.2%)！ See you in Seoul！
 * **[2025-07]** 1 paper accepted by ACM Multimedia 2025！
 
-Publication
+Publications
 ======
 
 {% include publications-list.html %}
