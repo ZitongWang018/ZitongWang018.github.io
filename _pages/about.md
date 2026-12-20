@@ -11,6 +11,8 @@ About me
 ======
 I'm Zitong Wang, currently an undergraduate student at [Sun Yat-sen University](https://www.sysu.edu.cn/), where I'm mentored by Prof. [Weibin Wu](https://sse.sysu.edu.cn/teacher/249). I will join the [LAI Lab](https://qcwthu.github.io/) at [HKUST(GZ)](https://www.hkust-gz.edu.cn/) as a PhD student under the supervision of Prof. [Chengwei Qin](https://qcwthu.github.io/). Previously, I was fortunate to work as a research intern at the [LUMIA Lab](https://github.com/LUMIA-Group) with Prof. [Zhouhan Lin](https://hantek.github.io/). My research interests include LLM pretraining, post-training data, agentic RL, and AI for finance.
 
+I also enjoy solving elegant inequalities and exploring how far they can be generalized. One of my favorites is **[IMO 2021 P2](https://www.imo-official.org/problems/2021/)**.
+
 News 🔥
 ======
 * **[2026-12]** [Delta-K](https://arxiv.org/abs/2603.10210) was accepted at AAAI 2027! I've wanted to visit Montréal for years!
