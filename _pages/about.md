@@ -9,15 +9,7 @@ redirect_from:
 
 About me
 ======
-I'm Zitong Wang, an incoming PhD student at [HKUST(GZ)](https://www.hkust-gz.edu.cn/). I'll be joining the [LAI Lab](https://qcwthu.github.io/) under the supervision of Prof. [Chengwei Qin](https://qcwthu.github.io/).
-
-I'm currently an undergraduate at [Sun Yat-sen University](https://www.sysu.edu.cn/), mentored by Prof. [Weibin Wu](https://sse.sysu.edu.cn/teacher/249). Previously, I interned at the [LUMIA Lab](https://github.com/LUMIA-Group) under the supervision of Prof. [Zhouhan Lin](https://hantek.github.io/).
-
-**Research interests**
-
-* LLM pretraining
-* Post-training data
-* Agentic RL
+I'm Zitong Wang, currently an undergraduate student at [Sun Yat-sen University](https://www.sysu.edu.cn/), where I'm mentored by Prof. [Weibin Wu](https://sse.sysu.edu.cn/teacher/249). I will join the [LAI Lab](https://qcwthu.github.io/) at [HKUST(GZ)](https://www.hkust-gz.edu.cn/) as a PhD student under the supervision of Prof. [Chengwei Qin](https://qcwthu.github.io/). Previously, I was fortunate to work as a research intern at the [LUMIA Lab](https://github.com/LUMIA-Group) with Prof. [Zhouhan Lin](https://hantek.github.io/). My research interests include LLM pretraining, post-training data, agentic RL, and AI for finance.
 
 News 🔥
 ======
