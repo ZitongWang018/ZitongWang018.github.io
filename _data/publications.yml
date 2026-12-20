@@ -76,3 +76,9 @@
       url: "https://dl.acm.org/doi/pdf/10.1145/3746027.3755124"
     - label: Project
       url: "https://github.com/ZitongWang018/PhyVIB"
+
+- title: "Steering Exploration, Splitting Credit: Zero-Data Self-Play for Open-Ended Language Agents"
+  category: agent
+  teaser: "/images/steering-exploration.png"
+  authors_html: "<strong><u>Zitong Wang</u></strong>, Chengwei Qin"
+  links: []
